@@ -1,72 +1,7 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "28.11.2026 21:54",
+ "sourceUpdated": "28.11.2026 23:26",
  "days": [
-  {
-   "date": "2026-11-28",
-   "halfHours": [
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on"
-   ],
-   "outages": [
-    {
-     "start": "06:00",
-     "end": "11:30",
-     "maybe": false
-    },
-    {
-     "start": "16:00",
-     "end": "19:30",
-     "maybe": false
-    }
-   ]
-  },
   {
    "date": "2026-11-29",
    "halfHours": [
@@ -137,66 +72,6 @@
  "pump": {
   "group": "GPV1.2",
   "days": [
-   {
-    "date": "2026-11-28",
-    "halfHours": [
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on"
-    ],
-    "outages": [
-     {
-      "start": "14:30",
-      "end": "22:00",
-      "maybe": false
-     }
-    ]
-   },
    {
     "date": "2026-11-29",
     "halfHours": [
