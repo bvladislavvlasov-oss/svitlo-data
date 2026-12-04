@@ -1,16 +1,10 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "04.12.2026 12:48",
+ "sourceUpdated": "04.12.2026 22:28",
  "days": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "halfHours": [
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
     "on",
     "on",
     "on",
@@ -28,7 +22,9 @@
     "off",
     "off",
     "off",
-    "off",
+    "on",
+    "on",
+    "on",
     "on",
     "on",
     "on",
@@ -47,27 +43,26 @@
     "off",
     "off",
     "off",
-    "off",
-    "off",
-    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
     "on",
     "on",
     "on"
    ],
    "outages": [
     {
-     "start": "00:00",
-     "end": "01:00",
+     "start": "04:30",
+     "end": "08:30",
      "maybe": false
     },
     {
-     "start": "07:30",
-     "end": "12:00",
-     "maybe": false
-    },
-    {
-     "start": "17:00",
-     "end": "22:30",
+     "start": "15:00",
+     "end": "19:00",
      "maybe": false
     }
    ]
@@ -78,12 +73,8 @@
   "group": "GPV1.2",
   "days": [
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "halfHours": [
-     "off",
-     "off",
-     "off",
-     "off",
      "on",
      "on",
      "on",
@@ -95,20 +86,14 @@
      "on",
      "on",
      "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "on",
      "on",
      "on",
@@ -126,23 +111,23 @@
      "off",
      "off",
      "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "on",
      "on"
     ],
     "outages": [
      {
-      "start": "00:00",
-      "end": "02:00",
-      "maybe": false
-     },
-     {
-      "start": "07:30",
-      "end": "14:30",
-      "maybe": false
-     },
-     {
-      "start": "19:00",
-      "end": "23:00",
+      "start": "14:00",
+      "end": "20:00",
       "maybe": false
      }
     ]
