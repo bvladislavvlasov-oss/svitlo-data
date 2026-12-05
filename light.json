@@ -1,6 +1,6 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "05.12.2026 13:28",
+ "sourceUpdated": "05.12.2026 21:32",
  "days": [
   {
    "date": "2026-12-05",
@@ -66,14 +66,74 @@
      "maybe": false
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "halfHours": [
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on"
+   ],
+   "outages": [
+    {
+     "start": "01:30",
+     "end": "05:30",
+     "maybe": false
+    },
+    {
+     "start": "13:00",
+     "end": "19:00",
+     "maybe": false
+    }
+   ]
   }
  ],
- "emergency": {
-  "type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-  "start": "14:09 05.12.2026",
-  "end": "20:00 05.12.2026",
-  "kind": "2"
- },
+ "emergency": null,
  "pump": {
   "group": "GPV1.2",
   "days": [
@@ -118,8 +178,8 @@
      "off",
      "off",
      "off",
-     "off",
-     "off",
+     "on",
+     "on",
      "on",
      "on",
      "on",
@@ -137,7 +197,77 @@
      },
      {
       "start": "15:00",
-      "end": "20:00",
+      "end": "19:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "01:30",
+      "end": "05:30",
+      "maybe": false
+     },
+     {
+      "start": "12:00",
+      "end": "16:00",
+      "maybe": false
+     },
+     {
+      "start": "22:00",
+      "end": "24:00",
       "maybe": false
      }
     ]
