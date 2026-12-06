@@ -1,6 +1,6 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "06.12.2026 20:22",
+ "sourceUpdated": "06.12.2026 23:17",
  "days": [
   {
    "date": "2026-12-06",
@@ -70,10 +70,10 @@
   {
    "date": "2026-12-07",
    "halfHours": [
-    "on",
-    "on",
-    "on",
-    "on",
+    "off",
+    "off",
+    "off",
+    "off",
     "on",
     "on",
     "on",
@@ -120,6 +120,11 @@
     "on"
    ],
    "outages": [
+    {
+     "start": "00:00",
+     "end": "02:00",
+     "maybe": false
+    },
     {
      "start": "10:00",
      "end": "16:00",
