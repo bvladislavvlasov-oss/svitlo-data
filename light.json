@@ -1,6 +1,6 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "07.12.2026 14:52",
+ "sourceUpdated": "07.12.2026 21:43",
  "days": [
   {
    "date": "2026-12-07",
@@ -71,6 +71,60 @@
      "maybe": false
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "halfHours": [
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on"
+   ],
+   "outages": []
   }
  ],
  "emergency": {
@@ -148,6 +202,66 @@
      {
       "start": "18:00",
       "end": "22:30",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "06:00",
+      "end": "08:00",
       "maybe": false
      }
     ]
