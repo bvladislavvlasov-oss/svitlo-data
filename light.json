@@ -1,6 +1,6 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "07.12.2026 21:43",
+ "sourceUpdated": "07.12.2026 22:16",
  "days": [
   {
    "date": "2026-12-07",
@@ -87,6 +87,16 @@
     "on",
     "on",
     "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
     "on",
     "on",
     "on",
@@ -95,27 +105,17 @@
     "on",
     "on",
     "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
     "on",
     "on",
     "on",
@@ -124,7 +124,18 @@
     "on",
     "on"
    ],
-   "outages": []
+   "outages": [
+    {
+     "start": "06:00",
+     "end": "11:00",
+     "maybe": false
+    },
+    {
+     "start": "15:00",
+     "end": "20:30",
+     "maybe": false
+    }
+   ]
   }
  ],
  "emergency": {
@@ -184,9 +195,9 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
-     "on"
+     "off",
+     "off",
+     "off"
     ],
     "outages": [
      {
@@ -201,7 +212,7 @@
      },
      {
       "start": "18:00",
-      "end": "22:30",
+      "end": "24:00",
       "maybe": false
      }
     ]
@@ -225,6 +236,15 @@
      "off",
      "off",
      "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
      "on",
      "on",
      "on",
@@ -232,24 +252,15 @@
      "on",
      "on",
      "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
      "on",
      "on",
      "on",
@@ -261,7 +272,12 @@
     "outages": [
      {
       "start": "06:00",
-      "end": "08:00",
+      "end": "12:30",
+      "maybe": false
+     },
+     {
+      "start": "16:00",
+      "end": "20:30",
       "maybe": false
      }
     ]
