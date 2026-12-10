@@ -1,6 +1,6 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "10.12.2026 03:09",
+ "sourceUpdated": "10.12.2026 22:02",
  "days": [
   {
    "date": "2026-12-10",
@@ -67,6 +67,76 @@
     },
     {
      "start": "20:30",
+     "end": "24:00",
+     "maybe": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "halfHours": [
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off"
+   ],
+   "outages": [
+    {
+     "start": "00:00",
+     "end": "00:30",
+     "maybe": false
+    },
+    {
+     "start": "08:30",
+     "end": "14:30",
+     "maybe": false
+    },
+    {
+     "start": "19:00",
      "end": "24:00",
      "maybe": false
     }
@@ -138,6 +208,76 @@
      {
       "start": "21:00",
       "end": "24:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "halfHours": [
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "00:30",
+      "maybe": false
+     },
+     {
+      "start": "07:30",
+      "end": "12:30",
+      "maybe": false
+     },
+     {
+      "start": "17:30",
+      "end": "23:00",
       "maybe": false
      }
     ]
