@@ -1,6 +1,6 @@
 {
  "group": "GPV2.2",
- "sourceUpdated": "10.12.2026 22:02",
+ "sourceUpdated": "10.12.2026 22:36",
  "days": [
   {
    "date": "2026-12-10",
@@ -143,12 +143,7 @@
    ]
   }
  ],
- "emergency": {
-  "type": "Аварійні ремонтні роботи",
-  "start": "18:07 10.12.2026",
-  "end": "01:30 11.12.2026",
-  "kind": "2"
- },
+ "emergency": null,
  "pump": {
   "group": "GPV1.2",
   "days": [
