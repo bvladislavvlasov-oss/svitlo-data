@@ -73,7 +73,158 @@
    ]
   }
  ],
- "emergency": null,
+ "groups": {
+  "GPV6.2": [
+   {
+    "date": "2026-12-11",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "04:00",
+      "end": "04:30",
+      "maybe": false
+     },
+     {
+      "start": "06:00",
+      "end": "09:00",
+      "maybe": false
+     },
+     {
+      "start": "14:00",
+      "end": "18:00",
+      "maybe": false
+     }
+    ]
+   }
+  ],
+  "GPV2.2": [
+   {
+    "date": "2026-12-11",
+    "halfHours": [
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "00:30",
+      "maybe": false
+     },
+     {
+      "start": "08:30",
+      "end": "14:30",
+      "maybe": false
+     },
+     {
+      "start": "19:00",
+      "end": "24:00",
+      "maybe": false
+     }
+    ]
+   }
+  ]
+ },
+ "emergency": {
+  "type": "Аварійні ремонтні роботи",
+  "start": "14:04 11.12.2026",
+  "end": "22:00 11.12.2026",
+  "kind": "2"
+ },
  "pump": {
   "group": "GPV1.2",
   "days": [
