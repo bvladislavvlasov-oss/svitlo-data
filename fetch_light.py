@@ -17,6 +17,8 @@ CITY = os.environ["DTEK_CITY"]          # напр. "с. Чабани" — як 
 STREET = os.environ["DTEK_STREET"]      # напр. "вул. ..." — як на сайті ДТЕК
 GROUP = os.environ.get("DTEK_GROUP", "GPV2.2")
 PUMP_GROUP = os.environ.get("DTEK_PUMP_GROUP", "GPV1.2")  # насосна — від неї залежить вода
+# будинок зі «складною схемою»: частини підключені до різних черг — пишемо графіки всіх, сервер Dim вибирає за фактом
+ALT_GROUPS = [g for g in os.environ.get("DTEK_GROUPS", "GPV2.2,GPV6.2").split(",") if g.strip()]
 HOUSE = os.environ.get("DTEK_HOUSE", "")                  # номер будинку (необов'язково)
 # адреса насосної (необов'язково); без неї шукаємо будинки черги 1.2 на своїй вулиці
 PUMP_CITY = os.environ.get("DTEK_PUMP_CITY", "")
@@ -187,14 +189,29 @@ async def main() -> None:
     if PUMP_HOUSE and pump_houses:
         print("насосну знайдено:", PUMP_HOUSE in pump_houses, "черга:", (pump_houses.get(PUMP_HOUSE) or {}).get("sub_type_reason"))
 
-    days = build_days(GROUP)
+    # ДТЕК переводить будинки між чергами (4Б: 2.2 → 6.2, грудень 2026) — черга з сайту важить більше за налаштування
+    group = GROUP
+    own = ((houses.get(HOUSE) or {}).get("sub_type_reason") or []) if HOUSE else []
+    if isinstance(own, str):
+        own = [own]
+    own = [g for g in own if isinstance(g, str) and g.startswith("GPV")]
+    if own and GROUP not in own:
+        group = own[0]
+        print("черга будинку на сайті:", own, "→ беремо", group)
+    days = build_days(group)
+    groups = {}
+    for g in dict.fromkeys([group] + list(own) + ALT_GROUPS):
+        g_days = build_days(g.strip())
+        if g_days:
+            groups[g.strip()] = g_days
     pump_days = build_days(PUMP_GROUP)
 
     data = {
-        "group": GROUP,
+        "group": group,
         "sourceUpdated": fact.update if fact else None,
         "days": days,
-        "emergency": emergency(houses, GROUP, HOUSE),
+        "groups": groups,
+        "emergency": emergency(houses, group, HOUSE),
         "pump": {
             "group": PUMP_GROUP,
             "days": pump_days,
