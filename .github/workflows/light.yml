@@ -37,9 +37,8 @@ jobs:
           DTEK_STREET: ${{ secrets.DTEK_STREET }}
           DTEK_GROUP: GPV6.2
           DTEK_HOUSE: ${{ secrets.DTEK_HOUSE }}
-          DTEK_PUMP_CITY: ${{ secrets.DTEK_PUMP_CITY }}
-          DTEK_PUMP_STREET: ${{ secrets.DTEK_PUMP_STREET }}
-          DTEK_PUMP_HOUSE: ${{ secrets.DTEK_PUMP_HOUSE }}
+          # вода з 12.12.2026: насосна на черзі 3.1 (аварійні беруться з будинків цієї черги на нашій вулиці)
+          DTEK_PUMP_GROUP: GPV3.1
 
       - run: |
           git config user.name "light-bot"
