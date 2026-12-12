@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "12.12.2026 20:55",
+ "sourceUpdated": "12.12.2026 22:08",
  "days": [
   {
    "date": "2026-12-12",
@@ -67,6 +67,76 @@
     },
     {
      "start": "22:30",
+     "end": "24:00",
+     "maybe": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "halfHours": [
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off"
+   ],
+   "outages": [
+    {
+     "start": "00:00",
+     "end": "01:30",
+     "maybe": false
+    },
+    {
+     "start": "09:00",
+     "end": "13:30",
+     "maybe": false
+    },
+    {
+     "start": "19:30",
      "end": "24:00",
      "maybe": false
     }
@@ -144,6 +214,76 @@
       "maybe": false
      }
     ]
+   },
+   {
+    "date": "2026-12-13",
+    "halfHours": [
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "01:30",
+      "maybe": false
+     },
+     {
+      "start": "09:00",
+      "end": "13:30",
+      "maybe": false
+     },
+     {
+      "start": "19:30",
+      "end": "24:00",
+      "maybe": false
+     }
+    ]
    }
   ],
   "GPV2.2": [
@@ -208,6 +348,71 @@
      {
       "start": "14:00",
       "end": "19:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "13:00",
+      "end": "19:00",
+      "maybe": false
+     },
+     {
+      "start": "22:30",
+      "end": "24:00",
       "maybe": false
      }
     ]
@@ -284,6 +489,71 @@
      {
       "start": "18:30",
       "end": "24:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "10:00",
+      "end": "12:30",
+      "maybe": false
+     },
+     {
+      "start": "16:30",
+      "end": "22:00",
       "maybe": false
      }
     ]
