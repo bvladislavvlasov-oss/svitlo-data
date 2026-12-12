@@ -221,11 +221,15 @@
   "kind": "2"
  },
  "pump": {
-  "group": "GPV1.2",
+  "group": "GPV3.1",
   "days": [
    {
     "date": "2026-12-12",
     "halfHours": [
+     "off",
+     "off",
+     "off",
+     "on",
      "on",
      "on",
      "on",
@@ -243,27 +247,23 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
      "off",
      "off",
      "off",
      "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "off",
      "off",
      "off",
@@ -277,18 +277,28 @@
     ],
     "outages": [
      {
-      "start": "06:00",
-      "end": "08:30",
+      "start": "00:00",
+      "end": "01:30",
       "maybe": false
      },
      {
-      "start": "17:00",
+      "start": "08:00",
+      "end": "14:30",
+      "maybe": false
+     },
+     {
+      "start": "19:00",
       "end": "22:00",
       "maybe": false
      }
     ]
    }
   ],
-  "emergency": null
+  "emergency": {
+   "type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+   "start": "08:03 12.12.2026",
+   "end": "14:30 12.12.2026",
+   "kind": "2"
+  }
  }
 }
