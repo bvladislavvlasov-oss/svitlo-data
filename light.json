@@ -3,76 +3,6 @@
  "sourceUpdated": "13.12.2026 20:40",
  "days": [
   {
-   "date": "2026-12-13",
-   "halfHours": [
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off"
-   ],
-   "outages": [
-    {
-     "start": "00:00",
-     "end": "01:30",
-     "maybe": false
-    },
-    {
-     "start": "08:30",
-     "end": "13:30",
-     "maybe": false
-    },
-    {
-     "start": "19:30",
-     "end": "24:00",
-     "maybe": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-14",
    "halfHours": [
     "on",
@@ -141,76 +71,6 @@
  "groups": {
   "GPV6.2": [
    {
-    "date": "2026-12-13",
-    "halfHours": [
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off"
-    ],
-    "outages": [
-     {
-      "start": "00:00",
-      "end": "01:30",
-      "maybe": false
-     },
-     {
-      "start": "08:30",
-      "end": "13:30",
-      "maybe": false
-     },
-     {
-      "start": "19:30",
-      "end": "24:00",
-      "maybe": false
-     }
-    ]
-   },
-   {
     "date": "2026-12-14",
     "halfHours": [
      "on",
@@ -277,76 +137,6 @@
    }
   ],
   "GPV2.2": [
-   {
-    "date": "2026-12-13",
-    "halfHours": [
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off"
-    ],
-    "outages": [
-     {
-      "start": "01:00",
-      "end": "05:30",
-      "maybe": false
-     },
-     {
-      "start": "13:00",
-      "end": "17:00",
-      "maybe": false
-     },
-     {
-      "start": "22:30",
-      "end": "24:00",
-      "maybe": false
-     }
-    ]
-   },
    {
     "date": "2026-12-14",
     "halfHours": [
@@ -419,85 +209,10 @@
    }
   ]
  },
- "emergency": {
-  "type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-  "start": "19:36 13.12.2026",
-  "end": "00:00 14.12.2026",
-  "kind": "2"
- },
+ "emergency": null,
  "pump": {
   "group": "GPV3.1",
   "days": [
-   {
-    "date": "2026-12-13",
-    "halfHours": [
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on"
-    ],
-    "outages": [
-     {
-      "start": "00:00",
-      "end": "01:30",
-      "maybe": false
-     },
-     {
-      "start": "04:30",
-      "end": "08:30",
-      "maybe": false
-     },
-     {
-      "start": "16:30",
-      "end": "20:00",
-      "maybe": false
-     }
-    ]
-   },
    {
     "date": "2026-12-14",
     "halfHours": [
