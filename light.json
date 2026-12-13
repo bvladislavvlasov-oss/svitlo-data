@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "13.12.2026 19:03",
+ "sourceUpdated": "13.12.2026 20:40",
  "days": [
   {
    "date": "2026-12-13",
@@ -68,6 +68,71 @@
     {
      "start": "19:30",
      "end": "24:00",
+     "maybe": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "halfHours": [
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on"
+   ],
+   "outages": [
+    {
+     "start": "05:30",
+     "end": "10:30",
+     "maybe": false
+    },
+    {
+     "start": "15:00",
+     "end": "20:00",
      "maybe": false
     }
    ]
@@ -144,6 +209,71 @@
       "maybe": false
      }
     ]
+   },
+   {
+    "date": "2026-12-14",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "05:30",
+      "end": "10:30",
+      "maybe": false
+     },
+     {
+      "start": "15:00",
+      "end": "20:00",
+      "maybe": false
+     }
+    ]
    }
   ],
   "GPV2.2": [
@@ -212,6 +342,76 @@
      },
      {
       "start": "22:30",
+      "end": "24:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "halfHours": [
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "02:30",
+      "maybe": false
+     },
+     {
+      "start": "10:00",
+      "end": "17:00",
+      "maybe": false
+     },
+     {
+      "start": "20:30",
       "end": "24:00",
       "maybe": false
      }
@@ -294,6 +494,76 @@
      {
       "start": "16:30",
       "end": "20:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "halfHours": [
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "02:00",
+      "end": "06:00",
+      "maybe": false
+     },
+     {
+      "start": "13:00",
+      "end": "19:00",
+      "maybe": false
+     },
+     {
+      "start": "23:30",
+      "end": "24:00",
       "maybe": false
      }
     ]
