@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "13.12.2026 03:00",
+ "sourceUpdated": "13.12.2026 07:26",
  "days": [
   {
    "date": "2026-12-13",
@@ -22,9 +22,6 @@
     "on",
     "on",
     "on",
-    "on",
-    "off",
-    "off",
     "off",
     "off",
     "off",
@@ -33,6 +30,9 @@
     "off",
     "off",
     "on",
+    "on",
+    "off",
+    "off",
     "on",
     "on",
     "on",
@@ -61,8 +61,13 @@
      "maybe": false
     },
     {
-     "start": "09:00",
-     "end": "13:30",
+     "start": "08:30",
+     "end": "12:00",
+     "maybe": false
+    },
+    {
+     "start": "13:00",
+     "end": "14:00",
      "maybe": false
     },
     {
@@ -95,9 +100,6 @@
      "on",
      "on",
      "on",
-     "on",
-     "off",
-     "off",
      "off",
      "off",
      "off",
@@ -106,6 +108,9 @@
      "off",
      "off",
      "on",
+     "on",
+     "off",
+     "off",
      "on",
      "on",
      "on",
@@ -134,8 +139,13 @@
       "maybe": false
      },
      {
-      "start": "09:00",
-      "end": "13:30",
+      "start": "08:30",
+      "end": "12:00",
+      "maybe": false
+     },
+     {
+      "start": "13:00",
+      "end": "14:00",
       "maybe": false
      },
      {
@@ -174,8 +184,8 @@
      "on",
      "on",
      "on",
-     "on",
-     "on",
+     "off",
+     "off",
      "off",
      "off",
      "off",
@@ -206,7 +216,7 @@
       "maybe": false
      },
      {
-      "start": "13:00",
+      "start": "12:00",
       "end": "17:00",
       "maybe": false
      },
@@ -247,7 +257,7 @@
      "off",
      "off",
      "off",
-     "on",
+     "off",
      "on",
      "on",
      "on",
@@ -271,10 +281,10 @@
      "off",
      "off",
      "off",
-     "off",
-     "off",
-     "off",
-     "off",
+     "on",
+     "on",
+     "on",
+     "on",
      "on",
      "on",
      "on",
@@ -288,12 +298,12 @@
      },
      {
       "start": "04:30",
-      "end": "08:00",
+      "end": "08:30",
       "maybe": false
      },
      {
       "start": "16:30",
-      "end": "22:00",
+      "end": "20:00",
       "maybe": false
      }
     ]
