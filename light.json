@@ -3,81 +3,6 @@
  "sourceUpdated": "15.12.2026 23:44",
  "days": [
   {
-   "date": "2026-12-15",
-   "halfHours": [
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off"
-   ],
-   "outages": [
-    {
-     "start": "02:30",
-     "end": "06:00",
-     "maybe": false
-    },
-    {
-     "start": "09:00",
-     "end": "10:30",
-     "maybe": false
-    },
-    {
-     "start": "13:00",
-     "end": "19:00",
-     "maybe": false
-    },
-    {
-     "start": "23:30",
-     "end": "24:00",
-     "maybe": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-16",
    "halfHours": [
     "off",
@@ -151,81 +76,6 @@
  "groups": {
   "GPV6.2": [
    {
-    "date": "2026-12-15",
-    "halfHours": [
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off"
-    ],
-    "outages": [
-     {
-      "start": "02:30",
-      "end": "06:00",
-      "maybe": false
-     },
-     {
-      "start": "09:00",
-      "end": "10:30",
-      "maybe": false
-     },
-     {
-      "start": "13:00",
-      "end": "19:00",
-      "maybe": false
-     },
-     {
-      "start": "23:30",
-      "end": "24:00",
-      "maybe": false
-     }
-    ]
-   },
-   {
     "date": "2026-12-16",
     "halfHours": [
      "off",
@@ -298,76 +148,6 @@
   ],
   "GPV2.2": [
    {
-    "date": "2026-12-15",
-    "halfHours": [
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on"
-    ],
-    "outages": [
-     {
-      "start": "00:00",
-      "end": "01:00",
-      "maybe": false
-     },
-     {
-      "start": "06:00",
-      "end": "13:00",
-      "maybe": false
-     },
-     {
-      "start": "16:00",
-      "end": "22:00",
-      "maybe": false
-     }
-    ]
-   },
-   {
     "date": "2026-12-16",
     "halfHours": [
      "on",
@@ -434,85 +214,15 @@
    }
   ]
  },
- "emergency": null,
+ "emergency": {
+  "type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+  "start": "23:51 15.12.2026",
+  "end": "02:00 16.12.2026",
+  "kind": "2"
+ },
  "pump": {
   "group": "GPV3.1",
   "days": [
-   {
-    "date": "2026-12-15",
-    "halfHours": [
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off"
-    ],
-    "outages": [
-     {
-      "start": "00:00",
-      "end": "04:00",
-      "maybe": false
-     },
-     {
-      "start": "10:00",
-      "end": "13:00",
-      "maybe": false
-     },
-     {
-      "start": "15:00",
-      "end": "16:00",
-      "maybe": false
-     },
-     {
-      "start": "18:30",
-      "end": "24:00",
-      "maybe": false
-     }
-    ]
-   },
    {
     "date": "2026-12-16",
     "halfHours": [
@@ -579,11 +289,6 @@
     ]
    }
   ],
-  "emergency": {
-   "type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-   "start": "18:42 15.12.2026",
-   "end": "00:00 16.12.2026",
-   "kind": "2"
-  }
+  "emergency": null
  }
 }
