@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "23.12.2026 06:46",
+ "sourceUpdated": "23.12.2026 09:24",
  "days": [
   {
    "date": "2026-12-23",
@@ -33,8 +33,8 @@
     "off",
     "off",
     "off",
-    "on",
-    "on",
+    "off",
+    "off",
     "on",
     "on",
     "on",
@@ -49,10 +49,10 @@
     "off",
     "off",
     "off",
-    "on",
-    "on",
-    "on",
-    "on"
+    "off",
+    "off",
+    "off",
+    "off"
    ],
    "outages": [
     {
@@ -62,12 +62,12 @@
     },
     {
      "start": "10:00",
-     "end": "14:00",
+     "end": "15:00",
      "maybe": false
     },
     {
      "start": "20:30",
-     "end": "22:00",
+     "end": "24:00",
      "maybe": false
     }
    ]
@@ -106,8 +106,8 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
+     "off",
+     "off",
      "on",
      "on",
      "on",
@@ -122,10 +122,10 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
-     "on",
-     "on"
+     "off",
+     "off",
+     "off",
+     "off"
     ],
     "outages": [
      {
@@ -135,12 +135,12 @@
      },
      {
       "start": "10:00",
-      "end": "14:00",
+      "end": "15:00",
       "maybe": false
      },
      {
       "start": "20:30",
-      "end": "22:00",
+      "end": "24:00",
       "maybe": false
      }
     ]
@@ -237,8 +237,8 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
+     "off",
+     "off",
      "on",
      "on",
      "on",
@@ -258,22 +258,22 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on"
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off"
     ],
     "outages": [
      {
       "start": "06:00",
-      "end": "10:30",
+      "end": "11:30",
       "maybe": false
      },
      {
       "start": "18:00",
-      "end": "21:00",
+      "end": "24:00",
       "maybe": false
      }
     ]
