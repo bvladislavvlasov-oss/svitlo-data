@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "26.12.2026 13:26",
+ "sourceUpdated": "26.12.2026 15:57",
  "days": [
   {
    "date": "2026-12-26",
@@ -36,12 +36,12 @@
     "off",
     "off",
     "on",
-    "off",
     "on",
     "on",
     "on",
     "on",
-    "off",
+    "on",
+    "on",
     "on",
     "on",
     "on",
@@ -63,16 +63,6 @@
     {
      "start": "12:00",
      "end": "15:00",
-     "maybe": false
-    },
-    {
-     "start": "15:30",
-     "end": "16:00",
-     "maybe": false
-    },
-    {
-     "start": "18:00",
-     "end": "18:30",
      "maybe": false
     },
     {
@@ -119,12 +109,12 @@
      "off",
      "off",
      "on",
-     "off",
      "on",
      "on",
      "on",
      "on",
-     "off",
+     "on",
+     "on",
      "on",
      "on",
      "on",
@@ -146,16 +136,6 @@
      {
       "start": "12:00",
       "end": "15:00",
-      "maybe": false
-     },
-     {
-      "start": "15:30",
-      "end": "16:00",
-      "maybe": false
-     },
-     {
-      "start": "18:00",
-      "end": "18:30",
       "maybe": false
      },
      {
@@ -207,12 +187,12 @@
      "off",
      "off",
      "off",
+     "on",
      "off",
      "off",
-     "off",
-     "off",
-     "off",
-     "off",
+     "on",
+     "on",
+     "on",
      "off",
      "on",
      "on",
@@ -227,6 +207,16 @@
      },
      {
       "start": "14:30",
+      "end": "18:30",
+      "maybe": false
+     },
+     {
+      "start": "19:00",
+      "end": "20:00",
+      "maybe": false
+     },
+     {
+      "start": "21:30",
       "end": "22:00",
       "maybe": false
      }
@@ -277,8 +267,8 @@
      "on",
      "on",
      "on",
-     "off",
-     "off",
+     "on",
+     "on",
      "off",
      "off",
      "off",
@@ -302,7 +292,7 @@
       "maybe": false
      },
      {
-      "start": "18:00",
+      "start": "19:00",
       "end": "22:00",
       "maybe": false
      }
