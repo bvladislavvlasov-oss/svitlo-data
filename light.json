@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "28.12.2026 21:20",
+ "sourceUpdated": "28.12.2026 23:13",
  "days": [
   {
    "date": "2026-12-28",
@@ -67,6 +67,76 @@
     },
     {
      "start": "14:00",
+     "end": "24:00",
+     "maybe": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "halfHours": [
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off"
+   ],
+   "outages": [
+    {
+     "start": "01:00",
+     "end": "10:00",
+     "maybe": false
+    },
+    {
+     "start": "11:00",
+     "end": "20:30",
+     "maybe": false
+    },
+    {
+     "start": "23:00",
      "end": "24:00",
      "maybe": false
     }
@@ -144,6 +214,76 @@
       "maybe": false
      }
     ]
+   },
+   {
+    "date": "2026-12-29",
+    "halfHours": [
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "01:00",
+      "end": "10:00",
+      "maybe": false
+     },
+     {
+      "start": "11:00",
+      "end": "20:30",
+      "maybe": false
+     },
+     {
+      "start": "23:00",
+      "end": "24:00",
+      "maybe": false
+     }
+    ]
    }
   ],
   "GPV2.2": [
@@ -208,6 +348,76 @@
      {
       "start": "06:30",
       "end": "24:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "halfHours": [
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "03:00",
+      "maybe": false
+     },
+     {
+      "start": "04:00",
+      "end": "13:30",
+      "maybe": false
+     },
+     {
+      "start": "15:00",
+      "end": "23:30",
       "maybe": false
      }
     ]
@@ -278,6 +488,76 @@
      },
      {
       "start": "06:30",
+      "end": "24:00",
+      "maybe": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "halfHours": [
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "06:30",
+      "maybe": false
+     },
+     {
+      "start": "08:00",
+      "end": "17:00",
+      "maybe": false
+     },
+     {
+      "start": "18:00",
       "end": "24:00",
       "maybe": false
      }
