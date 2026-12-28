@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "28.12.2026 08:54",
+ "sourceUpdated": "28.12.2026 10:48",
  "days": [
   {
    "date": "2026-12-28",
@@ -30,7 +30,7 @@
     "off",
     "off",
     "off",
-    "on",
+    "off",
     "on",
     "on",
     "off",
@@ -62,7 +62,7 @@
     },
     {
      "start": "05:30",
-     "end": "12:30",
+     "end": "13:00",
      "maybe": false
     },
     {
@@ -103,7 +103,7 @@
      "off",
      "off",
      "off",
-     "on",
+     "off",
      "on",
      "on",
      "off",
@@ -135,7 +135,7 @@
      },
      {
       "start": "05:30",
-      "end": "12:30",
+      "end": "13:00",
       "maybe": false
      },
      {
@@ -248,9 +248,9 @@
      "off",
      "off",
      "off",
-     "on",
-     "on",
-     "on",
+     "off",
+     "off",
+     "off",
      "off",
      "off",
      "off",
@@ -283,11 +283,6 @@
      },
      {
       "start": "06:30",
-      "end": "11:00",
-      "maybe": false
-     },
-     {
-      "start": "12:30",
       "end": "20:00",
       "maybe": false
      },
