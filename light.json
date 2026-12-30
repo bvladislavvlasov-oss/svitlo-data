@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "30.12.2026 16:28",
+ "sourceUpdated": "30.12.2026 16:41",
  "days": [
   {
    "date": "2026-12-30",
@@ -300,5 +300,6 @@
    }
   ],
   "emergency": null
- }
+ },
+ "source": "Світлобот, CC BY 4.0, https://svitlobot.in.ua"
 }
