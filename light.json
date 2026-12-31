@@ -1,32 +1,11 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "01.01.2027 00:28",
+ "sourceUpdated": "01.01.2027 01:00",
  "days": [
   {
    "date": "2027-01-01",
    "halfHours": [
     "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
     "on",
     "on",
     "on",
@@ -49,6 +28,27 @@
     "off",
     "off",
     "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
     "on",
     "on",
     "on",
@@ -57,17 +57,17 @@
    "outages": [
     {
      "start": "00:00",
-     "end": "01:30",
+     "end": "00:30",
      "maybe": false
     },
     {
      "start": "04:00",
-     "end": "11:00",
+     "end": "11:30",
      "maybe": false
     },
     {
      "start": "14:30",
-     "end": "22:00",
+     "end": "21:30",
      "maybe": false
     }
    ]
@@ -79,8 +79,86 @@
     "date": "2027-01-01",
     "halfHours": [
      "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "off",
      "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on"
+    ],
+    "outages": [
+     {
+      "start": "00:00",
+      "end": "00:30",
+      "maybe": false
+     },
+     {
+      "start": "04:00",
+      "end": "11:30",
+      "maybe": false
+     },
+     {
+      "start": "14:30",
+      "end": "21:30",
+      "maybe": false
+     }
+    ]
+   }
+  ],
+  "GPV2.2": [
+   {
+    "date": "2027-01-01",
+    "halfHours": [
+     "off",
+     "off",
+     "off",
+     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "on",
      "on",
      "on",
@@ -107,12 +185,6 @@
      "on",
      "on",
      "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
      "off",
      "off",
      "off",
@@ -130,101 +202,24 @@
     "outages": [
      {
       "start": "00:00",
-      "end": "01:30",
-      "maybe": false
-     },
-     {
-      "start": "04:00",
-      "end": "11:00",
-      "maybe": false
-     },
-     {
-      "start": "14:30",
-      "end": "22:00",
-      "maybe": false
-     }
-    ]
-   }
-  ],
-  "GPV2.2": [
-   {
-    "date": "2027-01-01",
-    "halfHours": [
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off"
-    ],
-    "outages": [
-     {
-      "start": "00:00",
-      "end": "04:00",
+      "end": "02:00",
       "maybe": false
      },
      {
       "start": "07:00",
-      "end": "11:30",
+      "end": "14:00",
       "maybe": false
      },
      {
       "start": "17:30",
-      "end": "24:00",
+      "end": "22:00",
       "maybe": false
      }
     ]
    }
   ]
  },
- "emergency": {
-  "type": "Аварійні ремонтні роботи",
-  "start": "18:08 31.12.2026",
-  "end": "02:07 01.01.2027",
-  "kind": "2"
- },
+ "emergency": null,
  "pump": {
   "group": "GPV3.1",
   "days": [
@@ -240,11 +235,11 @@
      "off",
      "off",
      "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "off",
      "on",
      "on",
@@ -283,6 +278,11 @@
     "outages": [
      {
       "start": "01:00",
+      "end": "04:30",
+      "maybe": false
+     },
+     {
+      "start": "07:00",
       "end": "07:30",
       "maybe": false
      },
