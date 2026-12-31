@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "31.12.2026 13:01",
+ "sourceUpdated": "31.12.2026 14:03",
  "days": [
   {
    "date": "2026-12-31",
@@ -185,11 +185,11 @@
      "off",
      "off",
      "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "on",
      "on",
      "off",
@@ -212,7 +212,7 @@
      },
      {
       "start": "10:30",
-      "end": "20:00",
+      "end": "17:30",
       "maybe": false
      },
      {
@@ -309,7 +309,11 @@
     ]
    }
   ],
-  "emergency": null
- },
- "source": "Світлобот, CC BY 4.0, https://svitlobot.in.ua"
+  "emergency": {
+   "type": "Аварійні ремонтні роботи",
+   "start": "13:06 31.12.2026",
+   "end": "17:05 31.12.2026",
+   "kind": "2"
+  }
+ }
 }
