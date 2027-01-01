@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "01.01.2027 09:18",
+ "sourceUpdated": "01.01.2027 09:55",
  "days": [
   {
    "date": "2027-01-01",
@@ -26,8 +26,8 @@
     "on",
     "on",
     "on",
-    "off",
-    "off",
+    "on",
+    "on",
     "on",
     "on",
     "on",
@@ -66,11 +66,6 @@
      "maybe": false
     },
     {
-     "start": "10:30",
-     "end": "11:30",
-     "maybe": false
-    },
-    {
      "start": "14:30",
      "end": "22:00",
      "maybe": false
@@ -104,8 +99,8 @@
      "on",
      "on",
      "on",
-     "off",
-     "off",
+     "on",
+     "on",
      "on",
      "on",
      "on",
@@ -144,11 +139,6 @@
       "maybe": false
      },
      {
-      "start": "10:30",
-      "end": "11:30",
-      "maybe": false
-     },
-     {
       "start": "14:30",
       "end": "22:00",
       "maybe": false
@@ -182,14 +172,6 @@
      "off",
      "off",
      "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
      "on",
      "on",
      "on",
@@ -197,6 +179,12 @@
      "on",
      "off",
      "off",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
      "off",
      "off",
      "off",
@@ -206,8 +194,10 @@
      "off",
      "off",
      "off",
-     "off",
-     "off"
+     "on",
+     "on",
+     "on",
+     "on"
     ],
     "outages": [
      {
@@ -217,12 +207,17 @@
      },
      {
       "start": "09:00",
-      "end": "11:30",
+      "end": "11:00",
+      "maybe": false
+     },
+     {
+      "start": "13:30",
+      "end": "14:30",
       "maybe": false
      },
      {
       "start": "17:30",
-      "end": "24:00",
+      "end": "22:00",
       "maybe": false
      }
     ]
@@ -258,7 +253,7 @@
      "on",
      "on",
      "on",
-     "off",
+     "on",
      "off",
      "off",
      "off",
@@ -292,7 +287,7 @@
       "maybe": false
      },
      {
-      "start": "11:00",
+      "start": "11:30",
       "end": "18:30",
       "maybe": false
      },
