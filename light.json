@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "01.01.2027 07:33",
+ "sourceUpdated": "01.01.2027 09:06",
  "days": [
   {
    "date": "2027-01-01",
@@ -24,8 +24,8 @@
     "on",
     "on",
     "on",
-    "off",
-    "off",
+    "on",
+    "on",
     "off",
     "off",
     "on",
@@ -66,7 +66,7 @@
      "maybe": false
     },
     {
-     "start": "09:30",
+     "start": "10:30",
      "end": "11:30",
      "maybe": false
     },
@@ -102,8 +102,8 @@
      "on",
      "on",
      "on",
-     "off",
-     "off",
+     "on",
+     "on",
      "off",
      "off",
      "on",
@@ -144,7 +144,7 @@
       "maybe": false
      },
      {
-      "start": "09:30",
+      "start": "10:30",
       "end": "11:30",
       "maybe": false
      },
@@ -179,8 +179,8 @@
      "on",
      "on",
      "on",
-     "off",
-     "off",
+     "on",
+     "on",
      "off",
      "off",
      "off",
@@ -216,7 +216,7 @@
       "maybe": false
      },
      {
-      "start": "09:30",
+      "start": "10:30",
       "end": "14:30",
       "maybe": false
      },
