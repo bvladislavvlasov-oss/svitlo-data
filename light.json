@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "02.01.2027 03:13",
+ "sourceUpdated": "02.01.2027 03:24",
  "days": [
   {
    "date": "2027-01-02",
@@ -227,28 +227,6 @@
      "off",
      "off",
      "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "off",
-     "on",
-     "on",
-     "on",
-     "on",
-     "on",
      "on",
      "on",
      "on",
@@ -266,14 +244,36 @@
      "off",
      "off",
      "off",
-     "off",
      "on",
-     "on"
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "on",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off",
+     "off"
     ],
     "outages": [
      {
       "start": "00:00",
-      "end": "04:00",
+      "end": "03:00",
       "maybe": false
      },
      {
@@ -283,7 +283,7 @@
      },
      {
       "start": "19:00",
-      "end": "23:00",
+      "end": "24:00",
       "maybe": false
      }
     ]
