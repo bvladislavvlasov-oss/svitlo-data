@@ -1,6 +1,6 @@
 {
  "group": "GPV6.2",
- "sourceUpdated": "02.01.2027 12:20",
+ "sourceUpdated": "02.01.2027 14:23",
  "days": [
   {
    "date": "2027-01-02",
@@ -248,10 +248,10 @@
      "on",
      "on",
      "on",
-     "on",
-     "on",
-     "on",
-     "on",
+     "off",
+     "off",
+     "off",
+     "off",
      "on",
      "on",
      "on",
@@ -279,6 +279,11 @@
      {
       "start": "08:30",
       "end": "12:00",
+      "maybe": false
+     },
+     {
+      "start": "13:30",
+      "end": "15:30",
       "maybe": false
      },
      {
